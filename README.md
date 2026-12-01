@@ -10,6 +10,17 @@ Open to full-time Flutter and mobile engineering roles: remote, onsite or hybrid
 
 ---
 
+### Published Flutter packages
+
+I build open-source Dart tools that catch Flutter regressions before they reach production. Both packages earned **160/160 Pub points**.
+
+| Package | What it does | Links |
+|---|---|---|
+| **Flutter Asset Check** | Finds broken asset references in Flutter code and reports the exact Dart call site, with a suggested correction when available. | [Pub.dev](https://pub.dev/packages/flutter_asset_check) · [Source](https://github.com/DevWahabBaloch/flutter_asset_check) |
+| **Flutter Dependency Matrix** | Compares Pub resolution across Git commits and Flutter SDKs to catch dependency conflicts during upgrades and pull requests. | [Pub.dev](https://pub.dev/packages/flutter_dep_matrix) · [Source](https://github.com/DevWahabBaloch/flutter_dep_matrix) |
+
+---
+
 ### Production apps
 
 Most of my professional work ships under clients' and employers' store accounts, so the source code isn't public.
