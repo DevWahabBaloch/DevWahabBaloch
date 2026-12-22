@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="t d">
+<title id="t">Abdul Wahab — Mobile Software Engineer</title>
+<desc id="d">A technical illustration of a mobile device with layered architecture and connected native modules.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#10243B"/><stop offset="1" stop-color="#071421"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8fc8e9" stroke-opacity=".09"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="238" rx="15" fill="url(#bg)" stroke="#335570"/>
+<rect x="1" y="1" width="958" height="238" rx="15" fill="url(#grid)"/>
+<path d="M40 40h46" stroke="#61e5cf" stroke-width="4" stroke-linecap="round"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+ <text x="40" y="89" fill="#f1f7fb" font-size="48" font-weight="700" letter-spacing="-1.5">Abdul Wahab</text>
+ <text x="42" y="127" fill="#71e5d2" font-size="25" font-weight="600">Mobile Software Engineer</text>
+ <text x="42" y="160" fill="#bdd0de" font-size="17">Flutter · Native Android · Cross-platform systems</text>
+ <text x="42" y="207" fill="#91adc0" font-size="14" letter-spacing="1.5">PRODUCTS  /  NATIVE INTEGRATION  /  DEVELOPER TOOLS</text>
+</g>
+<g fill="none" stroke-linejoin="round">
+ <rect x="695" y="26" width="121" height="188" rx="20" stroke="#7b9db7" stroke-width="2" fill="#0c2032"/>
+ <rect x="706" y="40" width="99" height="160" rx="10" stroke="#41657e"/>
+ <path d="M744 33h24" stroke="#7b9db7" stroke-width="3" stroke-linecap="round"/>
+ <rect x="720" y="61" width="72" height="26" rx="5" fill="#143d51" stroke="#62e4d0"/>
+ <rect x="720" y="109" width="72" height="26" rx="5" fill="#143d51" stroke="#62e4d0"/>
+ <rect x="720" y="157" width="72" height="26" rx="5" fill="#143d51" stroke="#62e4d0"/>
+ <path d="M756 87v22m0 26v22M720 74h-34l-24 24h-56m186 24h36l24-24h55m-115 72h36l24 24h55" stroke="#60d8c4" stroke-width="1.5"/>
+ <g fill="#60d8c4" stroke="#10243b" stroke-width="2"><circle cx="604" cy="98" r="5"/><circle cx="907" cy="98" r="5"/><circle cx="907" cy="194" r="5"/></g>
+ <g fill="#77a7be"><circle cx="735" cy="74" r="3"/><circle cx="735" cy="122" r="3"/><circle cx="735" cy="170" r="3"/></g>
+ <path d="M745 74h32m-32 48h32m-32 48h32" stroke="#77a7be" stroke-linecap="round"/>
+</g>
+</svg>
