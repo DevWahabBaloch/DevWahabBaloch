@@ -4,7 +4,8 @@
 
 # Abdul Wahab
 
-**Senior Flutter Developer · Mobile Software Engineer**  
+**Senior Flutter Developer · Mobile Software Engineer**
+
 Lahore, Pakistan · [Portfolio](https://devwahabbaloch.web.app/) · [LinkedIn](https://www.linkedin.com/in/iamwahabbaloch/) · [Email](mailto:abdulwahabshafi001@gmail.com)
 
 I build and maintain Android and iOS applications, from consumer products used at scale to native camera integrations and developer tools. Over 4 years of professional mobile development, including native Android in Java, have shaped how I approach architecture, reliability and performance.
@@ -45,7 +46,7 @@ Automates the verification of Pakistani prize bonds across eight denominations. 
 
 ## Published Dart tooling
 
-I develop command-line tools that help Flutter teams catch regressions earlier in their development workflow.
+I develop command-line tools that help Flutter teams catch regressions earlier in their development workflow. Both packages scored 160/160 Pub points (December 2026).
 
 | Package | Engineering focus |
 | :--- | :--- |
