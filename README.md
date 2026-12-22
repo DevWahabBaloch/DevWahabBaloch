@@ -61,7 +61,9 @@ I develop command-line tools that help Flutter teams catch regressions earlier i
 | :--- | :--- |
 | **[FLIGHTS](https://play.google.com/store/apps/details?id=com.interdigital.flights)** | Live flight tracking, airport arrivals and departures, weather and REST integration with GetX/MVC. |
 | **[CHECUR](https://play.google.com/store/apps/details?id=com.app.convert.money.currencyconverter)** | Currency conversion, localization, cached rates and BLoC/Cubit with Clean Architecture. Also on [iOS](https://apps.apple.com/app/id6744959534). |
-| **Weight Loser / Blink / Radio Luisteren** | Wellness and streaming products, including Firebase integration, background playback, notifications and cross-platform state management. |
+| **Weight Loser: Fitness Tracker** · [Google Play](https://play.google.com/store/apps/details?id=com.weightloser.app) · [App Store](https://apps.apple.com/us/app/weight-loser-fitness-tracker/id6479640660) | Nutrition and fitness tracking, meal scanning, exercise plans and mindfulness tools. |
+| **Radio Luisteren** · [Google Play](https://play.google.com/store/apps/details?id=com.radio.luisteren) · [App Store](https://apps.apple.com/nl/app/radio-luisteren/id6737446191) | Dutch radio streaming, background playback, favourites, sleep timers, alarms, playlists and synchronized playback state. |
+| **Blink** | Wellness and mood management with Flutter, BLoC/Cubit and Firebase. |
 
 Product source is maintained in employer or client repositories. Further details and released work are available in my [portfolio](https://devwahabbaloch.web.app/).
 
