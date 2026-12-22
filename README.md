@@ -10,15 +10,13 @@
 
 Lahore, Pakistan · [Portfolio](https://devwahabbaloch.web.app/) · [LinkedIn](https://www.linkedin.com/in/iamwahabbaloch/) · [Email](mailto:abdulwahabshafi001@gmail.com)
 
-I build and maintain Android and iOS applications, from consumer products used at scale to native camera integrations and developer tools. Over 4 years of professional mobile development, including native Android in Java, have shaped how I approach architecture, reliability and performance.
+I build and maintain Android and iOS applications, from consumer products used at scale to native camera integrations and developer tools. Over 5 years of professional mobile development, including 4+ years in Flutter and a year of native Android development in Java, have shaped how I approach architecture, reliability and performance.
 
 **Currently at TechTix** · Two published Dart packages · Production mobile apps across aviation, finance and wellness
 
 ## Engineering projects
 
 ### [HemoTrace](https://github.com/DevWahabBaloch/hemotrace) — GPU simulation for wearable optics
-
-<img src="https://raw.githubusercontent.com/DevWahabBaloch/hemotrace/main/docs/media/green.png" width="250" align="right" alt="HemoTrace rendering green photon paths through a finger cross-section">
 
 A Flutter research prototype for exploring smart-ring LED and photodiode placement before building hardware. The simulation separates photon tracing from parameter re-evaluation, allowing interactive investigation of sensor layouts.
 
@@ -28,7 +26,9 @@ A Flutter research prototype for exploring smart-ring LED and photodiode placeme
 
 [Source and benchmark methodology](https://github.com/DevWahabBaloch/hemotrace)
 
-<br clear="all">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DevWahabBaloch/hemotrace/main/docs/media/green.png" width="220" alt="HemoTrace simulation rendering photon paths through a finger cross-section">
+</p>
 
 ### [Reframe Visual Inspection](https://github.com/DevWahabBaloch/reframe-visual-inspection) — native imaging and offline evidence
 
@@ -59,7 +59,7 @@ I develop command-line tools that help Flutter teams catch regressions earlier i
 
 | Product | What I worked on |
 | :--- | :--- |
-| **[FLIGHTS](https://play.google.com/store/apps/details?id=com.interdigital.flights)** | Live flight tracking, airport arrivals and departures, weather and REST integration with GetX/MVC. |
+| **FLIGHTS** · [Google Play](https://play.google.com/store/apps/details?id=com.interdigital.flights) · [App Store](https://apps.apple.com/id/app/flights-flight-schedules/id6749759108) | Live flight tracking, airport arrivals and departures, weather and REST integration with GetX/MVC. |
 | **[CHECUR](https://play.google.com/store/apps/details?id=com.app.convert.money.currencyconverter)** | Currency conversion, localization, cached rates and BLoC/Cubit with Clean Architecture. Also on [iOS](https://apps.apple.com/app/id6744959534). |
 | **Weight Loser: Fitness Tracker** · [Google Play](https://play.google.com/store/apps/details?id=com.weightloser.app) · [App Store](https://apps.apple.com/us/app/weight-loser-fitness-tracker/id6479640660) | Nutrition and fitness tracking, meal scanning, exercise plans and mindfulness tools. |
 | **Radio Luisteren** · [Google Play](https://play.google.com/store/apps/details?id=com.radio.luisteren) · [App Store](https://apps.apple.com/nl/app/radio-luisteren/id6737446191) | Dutch radio streaming, background playback, favourites, sleep timers, alarms, playlists and synchronized playback state. |
