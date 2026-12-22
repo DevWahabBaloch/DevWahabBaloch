@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero.svg">
   <img src="assets/hero.svg" width="960" alt="Abdul Wahab — Mobile Software Engineer. Flutter, Native Android and cross-platform systems.">
 </picture>
 
