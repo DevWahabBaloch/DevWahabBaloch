@@ -10,6 +10,17 @@ Open to full-time Flutter and mobile engineering roles: remote, onsite or hybrid
 
 ---
 
+### Spotlight: latest projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**HemoTrace**](https://github.com/DevWahabBaloch/hemotrace) | Watch light travel through a finger and try smart-ring sensor layouts before building them. A Monte Carlo photon simulation on the GPU, tracing 4–8 million photons per second on an Apple M4 Pro. A design aid, not a medical device. | Flutter, Dart, Metal, FFI build hooks |
+| [**Reframe Visual Inspection**](https://github.com/DevWahabBaloch/reframe-visual-inspection) | Offline-first toolkit for repeatable photo inspections: guided re-shoots, change detection and signed evidence reports. Early development. | Flutter, Kotlin, Swift, C++, OpenCV |
+
+<img src="https://raw.githubusercontent.com/DevWahabBaloch/hemotrace/main/docs/media/green.png" width="260" alt="HemoTrace: green light paths inside a finger cross-section">
+
+---
+
 ### Published Flutter packages
 
 I build open-source Dart tools that catch Flutter regressions before they reach production. Both packages earned **160/160 Pub points**.
@@ -60,6 +71,7 @@ Most of my professional work ships under clients' and employers' store accounts,
 | **Architecture** | Clean Architecture, MVC, MVVM, Dependency Injection |
 | **Backend & APIs** | REST APIs, Firebase, GraphQL, Socket.io, XML/RSS feeds |
 | **Storage** | SQLite, Hive, Firebase Firestore |
+| **Native & GPU** | Metal compute, Dart FFI and build hooks, Kotlin, Swift, C++, OpenCV |
 | **Integrations** | Stripe, Agora, Google Maps SDK, Google ML Kit (OCR) |
 | **Tools** | Git, GitHub, Xcode, Android Studio, VS Code |
 | **Practices** | Agile/Scrum, TDD, code review, App Store & Google Play deployment, localization |
