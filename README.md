@@ -40,6 +40,10 @@ An early-stage Flutter toolkit for repeatable photo inspections. It guides users
 
 [Source and architecture](https://github.com/DevWahabBaloch/reframe-visual-inspection)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DevWahabBaloch/reframe-visual-inspection/main/docs/media/camera.png" width="220" alt="Reframe's guided camera with brackets locked around a drawn test van on the iOS simulator">
+</p>
+
 ### [Prize Bond Checker](https://github.com/DevWahabBaloch/prize-bond-checker) — offline-first mobile workflows
 
 Automates the verification of Pakistani prize bonds across eight denominations. It combines live ML Kit OCR with throttled camera frames, local Hive storage, automatic draw checks, notifications, bulk imports and PDF reports. Developed as my BS Software Engineering final-year project, graded A+.
